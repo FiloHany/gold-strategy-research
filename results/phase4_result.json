@@ -1,0 +1,124 @@
+{
+  "n_trials": 341,
+  "whites_reality_check": {
+    "p_value": 0.8888,
+    "best_trial": 335,
+    "stat": 5.693509483742188,
+    "draws": 5000,
+    "mean_block": 6.0,
+    "best_id": "S1_H4_N65-sl1.5-ch3.0_d1trend"
+  },
+  "holdout": "not run (closed by the user)",
+  "candidates": {
+    "A": {
+      "combo": "S1_H4_N55-exitatr3_none",
+      "dsr": {
+        "sr_month": 0.10410808772612637,
+        "sr_annual": 0.3606409948409774,
+        "skew": 1.2067225334096283,
+        "kurt": 4.942427539437859,
+        "t": 194,
+        "sr0_month": 1.6582338301182422,
+        "dsr": 0.0,
+        "psr0": 0.9378986801184754
+      },
+      "rules": [
+        {
+          "rule": "R1 trades >= 200",
+          "value": "495",
+          "pass": true
+        },
+        {
+          "rule": "R2 exp > 0 and CI low > 0 (stressed)",
+          "value": "exp +0.099, CI -0.033 .. +0.244",
+          "pass": false
+        },
+        {
+          "rule": "R3 PF >= 1.2 (stressed)",
+          "value": "1.21",
+          "pass": true
+        },
+        {
+          "rule": "R4 quarters positive >= 70%",
+          "value": "49.2% of 65",
+          "pass": false
+        },
+        {
+          "rule": "R5 max DD at 0.5% <= 15%",
+          "value": "8.3%",
+          "pass": true
+        },
+        {
+          "rule": "R6 walk-forward OOS total R > 0 (stressed)",
+          "value": "+13.7 R over 460 trades (exp +0.030); base +29.8 R",
+          "pass": true
+        },
+        {
+          "rule": "R7 all 6 one-step neighbours exp > 0",
+          "value": "6/6; cube 100% of 27 > 0",
+          "pass": true
+        },
+        {
+          "rule": "R9 deflated Sharpe >= 0.95 (N = 341)",
+          "value": "DSR 0.000 (SR 0.36/yr; noise max 5.74/yr; PSR(0) 0.938)",
+          "pass": false
+        }
+      ]
+    },
+    "B": {
+      "combo": "S1_H4_N55-exitatr3_d1trend",
+      "dsr": {
+        "sr_month": 0.12520278407422164,
+        "sr_annual": 0.4337151665312547,
+        "skew": 1.6086270665031759,
+        "kurt": 6.751904534341152,
+        "t": 194,
+        "sr0_month": 1.6582338301182422,
+        "dsr": 0.0,
+        "psr0": 0.9725385571178333
+      },
+      "rules": [
+        {
+          "rule": "R1 trades >= 200",
+          "value": "335",
+          "pass": true
+        },
+        {
+          "rule": "R2 exp > 0 and CI low > 0 (stressed)",
+          "value": "exp +0.157, CI -0.025 .. +0.355",
+          "pass": false
+        },
+        {
+          "rule": "R3 PF >= 1.2 (stressed)",
+          "value": "1.32",
+          "pass": true
+        },
+        {
+          "rule": "R4 quarters positive >= 70%",
+          "value": "47.7% of 65",
+          "pass": false
+        },
+        {
+          "rule": "R5 max DD at 0.5% <= 15%",
+          "value": "6.8%",
+          "pass": true
+        },
+        {
+          "rule": "R6 walk-forward OOS total R > 0 (stressed)",
+          "value": "+31.5 R over 290 trades (exp +0.108); base +40.0 R",
+          "pass": true
+        },
+        {
+          "rule": "R7 all 6 one-step neighbours exp > 0",
+          "value": "6/6; cube 100% of 27 > 0",
+          "pass": true
+        },
+        {
+          "rule": "R9 deflated Sharpe >= 0.95 (N = 341)",
+          "value": "DSR 0.000 (SR 0.43/yr; noise max 5.74/yr; PSR(0) 0.973)",
+          "pass": false
+        }
+      ]
+    }
+  }
+}

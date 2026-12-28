@@ -1,0 +1,242 @@
+{
+  "clock_offset_ms": -148,
+  "fills_matched_for_offset": 872,
+  "fills_with_quote": 899,
+  "buy": {
+    "all_fills": {
+      "spread_at_fill": {
+        "n": 378,
+        "median": 1.85,
+        "mean": 2.61
+      },
+      "fill_vs_quote": {
+        "n": 378,
+        "median": 0.0,
+        "mean": 0.03
+      }
+    },
+    "with_signal_price": {
+      "total": {
+        "n": 128,
+        "median": 3.2,
+        "mean": 5.11
+      },
+      "drift": {
+        "n": 128,
+        "median": -0.05,
+        "mean": 1.79
+      },
+      "spread_at_fill": {
+        "n": 128,
+        "median": 3.3,
+        "mean": 3.25
+      },
+      "fill_vs_quote": {
+        "n": 128,
+        "median": 0.0,
+        "mean": 0.07
+      }
+    }
+  },
+  "sell": {
+    "all_fills": {
+      "spread_at_fill": {
+        "n": 521,
+        "median": 1.7,
+        "mean": 2.59
+      },
+      "fill_vs_quote": {
+        "n": 521,
+        "median": 0.0,
+        "mean": 0.09
+      }
+    },
+    "with_signal_price": {
+      "total": {
+        "n": 153,
+        "median": -0.2,
+        "mean": -0.55
+      },
+      "drift": {
+        "n": 153,
+        "median": -0.2,
+        "mean": -0.66
+      },
+      "spread_at_fill": {
+        "n": 153,
+        "median": 3.3,
+        "mean": 3.1
+      },
+      "fill_vs_quote": {
+        "n": 153,
+        "median": 0.0,
+        "mean": 0.1
+      }
+    }
+  },
+  "spread_at_fill_by_hour": {
+    "0": {
+      "n": 32,
+      "median": 2.1,
+      "mean": 2.53
+    },
+    "1": {
+      "n": 32,
+      "median": 2.0,
+      "mean": 2.78
+    },
+    "2": {
+      "n": 24,
+      "median": 2.1,
+      "mean": 2.59
+    },
+    "3": {
+      "n": 16,
+      "median": 2.1,
+      "mean": 2.44
+    },
+    "4": {
+      "n": 24,
+      "median": 2.1,
+      "mean": 2.28
+    },
+    "5": {
+      "n": 38,
+      "median": 1.7,
+      "mean": 2.65
+    },
+    "6": {
+      "n": 32,
+      "median": 1.7,
+      "mean": 2.18
+    },
+    "7": {
+      "n": 25,
+      "median": 1.7,
+      "mean": 2.1
+    },
+    "8": {
+      "n": 27,
+      "median": 1.7,
+      "mean": 2.33
+    },
+    "9": {
+      "n": 40,
+      "median": 1.5,
+      "mean": 1.29
+    },
+    "10": {
+      "n": 101,
+      "median": 1.7,
+      "mean": 1.74
+    },
+    "11": {
+      "n": 43,
+      "median": 1.7,
+      "mean": 2.27
+    },
+    "12": {
+      "n": 42,
+      "median": 2.15,
+      "mean": 2.92
+    },
+    "13": {
+      "n": 55,
+      "median": 1.7,
+      "mean": 2.11
+    },
+    "14": {
+      "n": 45,
+      "median": 1.7,
+      "mean": 2.31
+    },
+    "15": {
+      "n": 24,
+      "median": 1.6,
+      "mean": 1.71
+    },
+    "16": {
+      "n": 24,
+      "median": 1.7,
+      "mean": 2.05
+    },
+    "17": {
+      "n": 26,
+      "median": 1.7,
+      "mean": 2.27
+    },
+    "18": {
+      "n": 53,
+      "median": 1.6,
+      "mean": 1.67
+    },
+    "19": {
+      "n": 37,
+      "median": 1.5,
+      "mean": 1.72
+    },
+    "20": {
+      "n": 17,
+      "median": 2.3,
+      "mean": 2.9
+    },
+    "21": {
+      "n": 0
+    },
+    "22": {
+      "n": 103,
+      "median": 2.5,
+      "mean": 5.45
+    },
+    "23": {
+      "n": 39,
+      "median": 2.5,
+      "mean": 3.71
+    }
+  },
+  "drift_both_sides_13-14 UTC": {
+    "n": 35,
+    "median": -0.7,
+    "mean": 5.34,
+    "p90": 12.8,
+    "by_side": {
+      "buy": {
+        "n": 16,
+        "median": 3.5,
+        "mean": 15.88
+      },
+      "sell": {
+        "n": 19,
+        "median": -2.1,
+        "mean": -3.54
+      }
+    }
+  },
+  "drift_both_sides_other hours": {
+    "n": 246,
+    "median": -0.1,
+    "mean": -0.24,
+    "p90": 5.4,
+    "by_side": {
+      "buy": {
+        "n": 112,
+        "median": -0.25,
+        "mean": -0.22
+      },
+      "sell": {
+        "n": 134,
+        "median": -0.1,
+        "mean": -0.25
+      }
+    }
+  },
+  "excluded_note": "1 of 900 demo market fills since 2026-01-26 had no tick within 5 s of the fill and are left out",
+  "quoted_spread_overall": {
+    "median_pips": 1.78,
+    "mean_pips": 2.32,
+    "median_sec0_2_pips": 1.78,
+    "minutes": 314695,
+    "first_day_utc": "2026-01-25T23:00:00",
+    "last_day_utc": "2026-12-23T19:43:00"
+  }
+}

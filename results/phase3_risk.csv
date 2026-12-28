@@ -1,0 +1,33 @@
+candidate,combo,level,risk_pct,caps,lots,start,end,multiple,cagr_pct,max_dd_pct,taken,considered,skip_dd_kill,skip_sl_too_wide,skip_spread,skip_news,skip_lot_below_min,skip_daily_cap,skip_weekly_cap,killed_at,trades,is_capital_table_95,avg_risk_used_pct
+A,S1_H4_N55-exitatr3_none,base,0.25,on,fractional,100000.0,117903.03,1.179,1.03,3.95,493,493,0,0,0,0,0,0,0,,493,,
+A,S1_H4_N55-exitatr3_none,base,0.25,off,fractional,100000.0,117903.03,1.179,1.03,3.95,493,493,0,0,0,0,0,0,0,,493,,
+A,S1_H4_N55-exitatr3_none,base,0.5,on,fractional,100000.0,137938.44,1.379,2.01,7.78,493,493,0,0,0,0,0,0,0,,493,,
+A,S1_H4_N55-exitatr3_none,base,0.5,off,fractional,100000.0,137938.44,1.379,2.01,7.78,493,493,0,0,0,0,0,0,0,,493,,
+A,S1_H4_N55-exitatr3_none,base,1.0,on,fractional,100000.0,156658.59,1.567,2.82,15.06,440,630,185,0,0,0,0,5,0,1656882000,440,,
+A,S1_H4_N55-exitatr3_none,base,1.0,off,fractional,100000.0,184586.56,1.846,3.87,15.06,493,493,0,0,0,0,0,0,0,,493,,
+A,S1_H4_N55-exitatr3_none,stressed,0.25,on,fractional,100000.0,112882.83,1.129,0.75,4.24,492,502,0,0,10,0,0,0,0,,492,,
+A,S1_H4_N55-exitatr3_none,stressed,0.25,off,fractional,100000.0,112882.83,1.129,0.75,4.24,492,502,0,0,10,0,0,0,0,,492,,
+A,S1_H4_N55-exitatr3_none,stressed,0.5,on,fractional,100000.0,126464.4,1.265,1.47,8.33,492,502,0,0,10,0,0,0,0,,492,,
+A,S1_H4_N55-exitatr3_none,stressed,0.5,off,fractional,100000.0,126464.4,1.265,1.47,8.33,492,502,0,0,10,0,0,0,0,,492,,
+A,S1_H4_N55-exitatr3_none,stressed,1.0,on,fractional,100000.0,135109.65,1.351,1.88,15.23,438,640,187,0,10,0,0,5,0,1655283600,438,,
+A,S1_H4_N55-exitatr3_none,stressed,1.0,off,fractional,100000.0,155261.03,1.553,2.77,16.07,492,502,0,0,10,0,0,0,0,,492,,
+B,S1_H4_N55-exitatr3_d1trend,base,0.25,on,fractional,100000.0,116935.05,1.169,0.98,3.22,335,335,0,0,0,0,0,0,0,,335,,
+B,S1_H4_N55-exitatr3_d1trend,base,0.25,off,fractional,100000.0,116935.05,1.169,0.98,3.22,335,335,0,0,0,0,0,0,0,,335,,
+B,S1_H4_N55-exitatr3_d1trend,base,0.5,on,fractional,100000.0,135892.86,1.359,1.92,6.38,335,335,0,0,0,0,0,0,0,,335,,
+B,S1_H4_N55-exitatr3_d1trend,base,0.5,off,fractional,100000.0,135892.86,1.359,1.92,6.38,335,335,0,0,0,0,0,0,0,,335,,
+B,S1_H4_N55-exitatr3_d1trend,base,1.0,on,fractional,100000.0,180249.1,1.802,3.72,12.51,335,335,0,0,0,0,0,0,0,,335,,
+B,S1_H4_N55-exitatr3_d1trend,base,1.0,off,fractional,100000.0,180249.1,1.802,3.72,12.51,335,335,0,0,0,0,0,0,0,,335,,
+B,S1_H4_N55-exitatr3_d1trend,stressed,0.25,on,fractional,100000.0,113888.6,1.139,0.81,3.45,333,340,0,0,7,0,0,0,0,,333,,
+B,S1_H4_N55-exitatr3_d1trend,stressed,0.25,off,fractional,100000.0,113888.6,1.139,0.81,3.45,333,340,0,0,7,0,0,0,0,,333,,
+B,S1_H4_N55-exitatr3_d1trend,stressed,0.5,on,fractional,100000.0,128919.02,1.289,1.59,6.82,333,340,0,0,7,0,0,0,0,,333,,
+B,S1_H4_N55-exitatr3_d1trend,stressed,0.5,off,fractional,100000.0,128919.02,1.289,1.59,6.82,333,340,0,0,7,0,0,0,0,,333,,
+B,S1_H4_N55-exitatr3_d1trend,stressed,1.0,on,fractional,100000.0,162293.81,1.623,3.05,13.34,333,340,0,0,7,0,0,0,0,,333,,
+B,S1_H4_N55-exitatr3_d1trend,stressed,1.0,off,fractional,100000.0,162293.81,1.623,3.05,13.34,333,340,0,0,7,0,0,0,0,,333,,
+A,S1_H4_N55-exitatr3_none,stressed,0.5,on,"0.01 steps, today's stops",10000.0,12260.81,1.226,1.27,2.34,46,1498,0,0,28,0,1424,0,0,,46,False,0.452
+A,S1_H4_N55-exitatr3_none,stressed,0.5,on,"0.01 steps, today's stops",25000.0,30974.05,1.239,1.34,6.28,453,581,0,0,16,0,112,0,0,,453,False,0.367
+A,S1_H4_N55-exitatr3_none,stressed,0.5,on,"0.01 steps, today's stops",32400.0,38205.33,1.179,1.03,6.39,473,545,0,0,13,0,59,0,0,,473,True,0.386
+A,S1_H4_N55-exitatr3_none,stressed,0.5,on,"0.01 steps, today's stops",50000.0,61710.63,1.234,1.31,7.52,489,512,0,0,10,0,13,0,0,,489,False,0.418
+B,S1_H4_N55-exitatr3_d1trend,stressed,0.5,on,"0.01 steps, today's stops",10000.0,11418.56,1.142,0.83,2.55,28,1062,0,0,20,0,1014,0,0,,28,False,0.462
+B,S1_H4_N55-exitatr3_d1trend,stressed,0.5,on,"0.01 steps, today's stops",25000.0,30317.65,1.213,1.2,5.27,312,381,0,0,9,0,60,0,0,,312,False,0.371
+B,S1_H4_N55-exitatr3_d1trend,stressed,0.5,on,"0.01 steps, today's stops",31800.0,39485.79,1.242,1.35,5.34,319,363,0,0,7,0,37,0,0,,319,True,0.383
+B,S1_H4_N55-exitatr3_d1trend,stressed,0.5,on,"0.01 steps, today's stops",50000.0,61006.1,1.22,1.24,5.95,330,349,0,0,7,0,12,0,0,,330,False,0.421

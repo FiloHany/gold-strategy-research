@@ -1,0 +1,290 @@
+combo,stage,strategy,tf,params,filters,signals
+S1_M15_N20-exitch10_none,1,S1,M15,"{""N"": 20, ""exit"": ""ch10""}",none,38983
+S1_M15_N20-exitch10_news,1,S1,M15,"{""N"": 20, ""exit"": ""ch10""}",news,38515
+S1_M15_N20-exitch10_session,1,S1,M15,"{""N"": 20, ""exit"": ""ch10""}",session,20916
+S1_M15_N20-exitch10_d1trend,1,S1,M15,"{""N"": 20, ""exit"": ""ch10""}",d1trend,19577
+S1_M15_N20-exitch10_atrpct,1,S1,M15,"{""N"": 20, ""exit"": ""ch10""}",atrpct,28897
+S1_M15_N20-exitch20_none,1,S1,M15,"{""N"": 20, ""exit"": ""ch20""}",none,38983
+S1_M15_N20-exitch20_news,1,S1,M15,"{""N"": 20, ""exit"": ""ch20""}",news,38515
+S1_M15_N20-exitch20_session,1,S1,M15,"{""N"": 20, ""exit"": ""ch20""}",session,20916
+S1_M15_N20-exitch20_d1trend,1,S1,M15,"{""N"": 20, ""exit"": ""ch20""}",d1trend,19577
+S1_M15_N20-exitch20_atrpct,1,S1,M15,"{""N"": 20, ""exit"": ""ch20""}",atrpct,28897
+S1_M15_N20-exitatr3_none,1,S1,M15,"{""N"": 20, ""exit"": ""atr3""}",none,38983
+S1_M15_N20-exitatr3_news,1,S1,M15,"{""N"": 20, ""exit"": ""atr3""}",news,38515
+S1_M15_N20-exitatr3_session,1,S1,M15,"{""N"": 20, ""exit"": ""atr3""}",session,20916
+S1_M15_N20-exitatr3_d1trend,1,S1,M15,"{""N"": 20, ""exit"": ""atr3""}",d1trend,19577
+S1_M15_N20-exitatr3_atrpct,1,S1,M15,"{""N"": 20, ""exit"": ""atr3""}",atrpct,28897
+S1_M15_N55-exitch10_none,1,S1,M15,"{""N"": 55, ""exit"": ""ch10""}",none,21508
+S1_M15_N55-exitch10_news,1,S1,M15,"{""N"": 55, ""exit"": ""ch10""}",news,21165
+S1_M15_N55-exitch10_session,1,S1,M15,"{""N"": 55, ""exit"": ""ch10""}",session,13835
+S1_M15_N55-exitch10_d1trend,1,S1,M15,"{""N"": 55, ""exit"": ""ch10""}",d1trend,11178
+S1_M15_N55-exitch10_atrpct,1,S1,M15,"{""N"": 55, ""exit"": ""ch10""}",atrpct,18071
+S1_M15_N55-exitch20_none,1,S1,M15,"{""N"": 55, ""exit"": ""ch20""}",none,21508
+S1_M15_N55-exitch20_news,1,S1,M15,"{""N"": 55, ""exit"": ""ch20""}",news,21165
+S1_M15_N55-exitch20_session,1,S1,M15,"{""N"": 55, ""exit"": ""ch20""}",session,13835
+S1_M15_N55-exitch20_d1trend,1,S1,M15,"{""N"": 55, ""exit"": ""ch20""}",d1trend,11178
+S1_M15_N55-exitch20_atrpct,1,S1,M15,"{""N"": 55, ""exit"": ""ch20""}",atrpct,18071
+S1_M15_N55-exitatr3_none,1,S1,M15,"{""N"": 55, ""exit"": ""atr3""}",none,21508
+S1_M15_N55-exitatr3_news,1,S1,M15,"{""N"": 55, ""exit"": ""atr3""}",news,21165
+S1_M15_N55-exitatr3_session,1,S1,M15,"{""N"": 55, ""exit"": ""atr3""}",session,13835
+S1_M15_N55-exitatr3_d1trend,1,S1,M15,"{""N"": 55, ""exit"": ""atr3""}",d1trend,11178
+S1_M15_N55-exitatr3_atrpct,1,S1,M15,"{""N"": 55, ""exit"": ""atr3""}",atrpct,18071
+S2_M15_trendRF-refEMA20_none,1,S2,M15,"{""trend"": ""RF"", ""ref"": ""EMA20""}",none,53294
+S2_M15_trendRF-refEMA20_news,1,S2,M15,"{""trend"": ""RF"", ""ref"": ""EMA20""}",news,52584
+S2_M15_trendRF-refEMA20_session,1,S2,M15,"{""trend"": ""RF"", ""ref"": ""EMA20""}",session,26445
+S2_M15_trendRF-refEMA20_d1trend,1,S2,M15,"{""trend"": ""RF"", ""ref"": ""EMA20""}",d1trend,26942
+S2_M15_trendRF-refEMA20_atrpct,1,S2,M15,"{""trend"": ""RF"", ""ref"": ""EMA20""}",atrpct,37117
+S2_M15_trendRF-refKIJUN_none,1,S2,M15,"{""trend"": ""RF"", ""ref"": ""KIJUN""}",none,36403
+S2_M15_trendRF-refKIJUN_news,1,S2,M15,"{""trend"": ""RF"", ""ref"": ""KIJUN""}",news,35807
+S2_M15_trendRF-refKIJUN_session,1,S2,M15,"{""trend"": ""RF"", ""ref"": ""KIJUN""}",session,21031
+S2_M15_trendRF-refKIJUN_d1trend,1,S2,M15,"{""trend"": ""RF"", ""ref"": ""KIJUN""}",d1trend,17782
+S2_M15_trendRF-refKIJUN_atrpct,1,S2,M15,"{""trend"": ""RF"", ""ref"": ""KIJUN""}",atrpct,26352
+S2_M15_trendST-refEMA20_none,1,S2,M15,"{""trend"": ""ST"", ""ref"": ""EMA20""}",none,64098
+S2_M15_trendST-refEMA20_news,1,S2,M15,"{""trend"": ""ST"", ""ref"": ""EMA20""}",news,63368
+S2_M15_trendST-refEMA20_session,1,S2,M15,"{""trend"": ""ST"", ""ref"": ""EMA20""}",session,30909
+S2_M15_trendST-refEMA20_d1trend,1,S2,M15,"{""trend"": ""ST"", ""ref"": ""EMA20""}",d1trend,31088
+S2_M15_trendST-refEMA20_atrpct,1,S2,M15,"{""trend"": ""ST"", ""ref"": ""EMA20""}",atrpct,45000
+S2_M15_trendST-refKIJUN_none,1,S2,M15,"{""trend"": ""ST"", ""ref"": ""KIJUN""}",none,44957
+S2_M15_trendST-refKIJUN_news,1,S2,M15,"{""trend"": ""ST"", ""ref"": ""KIJUN""}",news,44314
+S2_M15_trendST-refKIJUN_session,1,S2,M15,"{""trend"": ""ST"", ""ref"": ""KIJUN""}",session,25219
+S2_M15_trendST-refKIJUN_d1trend,1,S2,M15,"{""trend"": ""ST"", ""ref"": ""KIJUN""}",d1trend,21492
+S2_M15_trendST-refKIJUN_atrpct,1,S2,M15,"{""trend"": ""ST"", ""ref"": ""KIJUN""}",atrpct,32468
+S3_M15_none,1,S3,M15,{},none,6956
+S3_M15_news,1,S3,M15,{},news,6890
+S3_M15_session,1,S3,M15,{},session,3883
+S3_M15_d1trend,1,S3,M15,{},d1trend,3449
+S3_M15_atrpct,1,S3,M15,{},atrpct,5328
+S4a_M15_none,1,S4a,M15,{},none,5952
+S4a_M15_news,1,S4a,M15,{},news,5893
+S4a_M15_session,1,S4a,M15,{},session,3470
+S4a_M15_d1trend,1,S4a,M15,{},d1trend,2972
+S4a_M15_atrpct,1,S4a,M15,{},atrpct,4629
+S4b_M15_none,1,S4b,M15,{},none,17831
+S4b_M15_news,1,S4b,M15,{},news,17540
+S4b_M15_session,1,S4b,M15,{},session,8119
+S4b_M15_d1trend,1,S4b,M15,{},d1trend,9560
+S4b_M15_atrpct,1,S4b,M15,{},atrpct,11299
+S1_H1_N20-exitch10_none,1,S1,H1,"{""N"": 20, ""exit"": ""ch10""}",none,9649
+S1_H1_N20-exitch10_news,1,S1,H1,"{""N"": 20, ""exit"": ""ch10""}",news,9588
+S1_H1_N20-exitch10_session,1,S1,H1,"{""N"": 20, ""exit"": ""ch10""}",session,5903
+S1_H1_N20-exitch10_d1trend,1,S1,H1,"{""N"": 20, ""exit"": ""ch10""}",d1trend,5085
+S1_H1_N20-exitch10_atrpct,1,S1,H1,"{""N"": 20, ""exit"": ""ch10""}",atrpct,7438
+S1_H1_N20-exitch20_none,1,S1,H1,"{""N"": 20, ""exit"": ""ch20""}",none,9649
+S1_H1_N20-exitch20_news,1,S1,H1,"{""N"": 20, ""exit"": ""ch20""}",news,9588
+S1_H1_N20-exitch20_session,1,S1,H1,"{""N"": 20, ""exit"": ""ch20""}",session,5903
+S1_H1_N20-exitch20_d1trend,1,S1,H1,"{""N"": 20, ""exit"": ""ch20""}",d1trend,5085
+S1_H1_N20-exitch20_atrpct,1,S1,H1,"{""N"": 20, ""exit"": ""ch20""}",atrpct,7438
+S1_H1_N20-exitatr3_none,1,S1,H1,"{""N"": 20, ""exit"": ""atr3""}",none,9649
+S1_H1_N20-exitatr3_news,1,S1,H1,"{""N"": 20, ""exit"": ""atr3""}",news,9588
+S1_H1_N20-exitatr3_session,1,S1,H1,"{""N"": 20, ""exit"": ""atr3""}",session,5903
+S1_H1_N20-exitatr3_d1trend,1,S1,H1,"{""N"": 20, ""exit"": ""atr3""}",d1trend,5085
+S1_H1_N20-exitatr3_atrpct,1,S1,H1,"{""N"": 20, ""exit"": ""atr3""}",atrpct,7438
+S1_H1_N55-exitch10_none,1,S1,H1,"{""N"": 55, ""exit"": ""ch10""}",none,5610
+S1_H1_N55-exitch10_news,1,S1,H1,"{""N"": 55, ""exit"": ""ch10""}",news,5575
+S1_H1_N55-exitch10_session,1,S1,H1,"{""N"": 55, ""exit"": ""ch10""}",session,3428
+S1_H1_N55-exitch10_d1trend,1,S1,H1,"{""N"": 55, ""exit"": ""ch10""}",d1trend,3199
+S1_H1_N55-exitch10_atrpct,1,S1,H1,"{""N"": 55, ""exit"": ""ch10""}",atrpct,4505
+S1_H1_N55-exitch20_none,1,S1,H1,"{""N"": 55, ""exit"": ""ch20""}",none,5610
+S1_H1_N55-exitch20_news,1,S1,H1,"{""N"": 55, ""exit"": ""ch20""}",news,5575
+S1_H1_N55-exitch20_session,1,S1,H1,"{""N"": 55, ""exit"": ""ch20""}",session,3428
+S1_H1_N55-exitch20_d1trend,1,S1,H1,"{""N"": 55, ""exit"": ""ch20""}",d1trend,3199
+S1_H1_N55-exitch20_atrpct,1,S1,H1,"{""N"": 55, ""exit"": ""ch20""}",atrpct,4505
+S1_H1_N55-exitatr3_none,1,S1,H1,"{""N"": 55, ""exit"": ""atr3""}",none,5610
+S1_H1_N55-exitatr3_news,1,S1,H1,"{""N"": 55, ""exit"": ""atr3""}",news,5575
+S1_H1_N55-exitatr3_session,1,S1,H1,"{""N"": 55, ""exit"": ""atr3""}",session,3428
+S1_H1_N55-exitatr3_d1trend,1,S1,H1,"{""N"": 55, ""exit"": ""atr3""}",d1trend,3199
+S1_H1_N55-exitatr3_atrpct,1,S1,H1,"{""N"": 55, ""exit"": ""atr3""}",atrpct,4505
+S2_H1_trendRF-refEMA20_none,1,S2,H1,"{""trend"": ""RF"", ""ref"": ""EMA20""}",none,12604
+S2_H1_trendRF-refEMA20_news,1,S2,H1,"{""trend"": ""RF"", ""ref"": ""EMA20""}",news,12512
+S2_H1_trendRF-refEMA20_session,1,S2,H1,"{""trend"": ""RF"", ""ref"": ""EMA20""}",session,7514
+S2_H1_trendRF-refEMA20_d1trend,1,S2,H1,"{""trend"": ""RF"", ""ref"": ""EMA20""}",d1trend,6370
+S2_H1_trendRF-refEMA20_atrpct,1,S2,H1,"{""trend"": ""RF"", ""ref"": ""EMA20""}",atrpct,8534
+S2_H1_trendRF-refKIJUN_none,1,S2,H1,"{""trend"": ""RF"", ""ref"": ""KIJUN""}",none,8122
+S2_H1_trendRF-refKIJUN_news,1,S2,H1,"{""trend"": ""RF"", ""ref"": ""KIJUN""}",news,8066
+S2_H1_trendRF-refKIJUN_session,1,S2,H1,"{""trend"": ""RF"", ""ref"": ""KIJUN""}",session,4845
+S2_H1_trendRF-refKIJUN_d1trend,1,S2,H1,"{""trend"": ""RF"", ""ref"": ""KIJUN""}",d1trend,3831
+S2_H1_trendRF-refKIJUN_atrpct,1,S2,H1,"{""trend"": ""RF"", ""ref"": ""KIJUN""}",atrpct,5934
+S2_H1_trendST-refEMA20_none,1,S2,H1,"{""trend"": ""ST"", ""ref"": ""EMA20""}",none,15680
+S2_H1_trendST-refEMA20_news,1,S2,H1,"{""trend"": ""ST"", ""ref"": ""EMA20""}",news,15553
+S2_H1_trendST-refEMA20_session,1,S2,H1,"{""trend"": ""ST"", ""ref"": ""EMA20""}",session,8967
+S2_H1_trendST-refEMA20_d1trend,1,S2,H1,"{""trend"": ""ST"", ""ref"": ""EMA20""}",d1trend,8023
+S2_H1_trendST-refEMA20_atrpct,1,S2,H1,"{""trend"": ""ST"", ""ref"": ""EMA20""}",atrpct,10632
+S2_H1_trendST-refKIJUN_none,1,S2,H1,"{""trend"": ""ST"", ""ref"": ""KIJUN""}",none,10747
+S2_H1_trendST-refKIJUN_news,1,S2,H1,"{""trend"": ""ST"", ""ref"": ""KIJUN""}",news,10667
+S2_H1_trendST-refKIJUN_session,1,S2,H1,"{""trend"": ""ST"", ""ref"": ""KIJUN""}",session,6275
+S2_H1_trendST-refKIJUN_d1trend,1,S2,H1,"{""trend"": ""ST"", ""ref"": ""KIJUN""}",d1trend,5251
+S2_H1_trendST-refKIJUN_atrpct,1,S2,H1,"{""trend"": ""ST"", ""ref"": ""KIJUN""}",atrpct,7657
+S3_H1_none,1,S3,H1,{},none,1768
+S3_H1_news,1,S3,H1,{},news,1761
+S3_H1_session,1,S3,H1,{},session,629
+S3_H1_d1trend,1,S3,H1,{},d1trend,944
+S3_H1_atrpct,1,S3,H1,{},atrpct,1308
+S4a_H1_none,1,S4a,H1,{},none,1543
+S4a_H1_news,1,S4a,H1,{},news,1538
+S4a_H1_session,1,S4a,H1,{},session,528
+S4a_H1_d1trend,1,S4a,H1,{},d1trend,829
+S4a_H1_atrpct,1,S4a,H1,{},atrpct,1163
+S4b_H1_none,1,S4b,H1,{},none,4457
+S4b_H1_news,1,S4b,H1,{},news,4421
+S4b_H1_session,1,S4b,H1,{},session,3036
+S4b_H1_d1trend,1,S4b,H1,{},d1trend,2598
+S4b_H1_atrpct,1,S4b,H1,{},atrpct,2781
+S1_H4_N20-exitch10_none,1,S1,H4,"{""N"": 20, ""exit"": ""ch10""}",none,2824
+S1_H4_N20-exitch10_news,1,S1,H4,"{""N"": 20, ""exit"": ""ch10""}",news,2817
+S1_H4_N20-exitch10_session,1,S1,H4,"{""N"": 20, ""exit"": ""ch10""}",session,1246
+S1_H4_N20-exitch10_d1trend,1,S1,H4,"{""N"": 20, ""exit"": ""ch10""}",d1trend,1676
+S1_H4_N20-exitch10_atrpct,1,S1,H4,"{""N"": 20, ""exit"": ""ch10""}",atrpct,2025
+S1_H4_N20-exitch20_none,1,S1,H4,"{""N"": 20, ""exit"": ""ch20""}",none,2824
+S1_H4_N20-exitch20_news,1,S1,H4,"{""N"": 20, ""exit"": ""ch20""}",news,2817
+S1_H4_N20-exitch20_session,1,S1,H4,"{""N"": 20, ""exit"": ""ch20""}",session,1246
+S1_H4_N20-exitch20_d1trend,1,S1,H4,"{""N"": 20, ""exit"": ""ch20""}",d1trend,1676
+S1_H4_N20-exitch20_atrpct,1,S1,H4,"{""N"": 20, ""exit"": ""ch20""}",atrpct,2025
+S1_H4_N20-exitatr3_none,1,S1,H4,"{""N"": 20, ""exit"": ""atr3""}",none,2824
+S1_H4_N20-exitatr3_news,1,S1,H4,"{""N"": 20, ""exit"": ""atr3""}",news,2817
+S1_H4_N20-exitatr3_session,1,S1,H4,"{""N"": 20, ""exit"": ""atr3""}",session,1246
+S1_H4_N20-exitatr3_d1trend,1,S1,H4,"{""N"": 20, ""exit"": ""atr3""}",d1trend,1676
+S1_H4_N20-exitatr3_atrpct,1,S1,H4,"{""N"": 20, ""exit"": ""atr3""}",atrpct,2025
+S1_H4_N55-exitch10_none,1,S1,H4,"{""N"": 55, ""exit"": ""ch10""}",none,1762
+S1_H4_N55-exitch10_news,1,S1,H4,"{""N"": 55, ""exit"": ""ch10""}",news,1759
+S1_H4_N55-exitch10_session,1,S1,H4,"{""N"": 55, ""exit"": ""ch10""}",session,709
+S1_H4_N55-exitch10_d1trend,1,S1,H4,"{""N"": 55, ""exit"": ""ch10""}",d1trend,1191
+S1_H4_N55-exitch10_atrpct,1,S1,H4,"{""N"": 55, ""exit"": ""ch10""}",atrpct,1275
+S1_H4_N55-exitch20_none,1,S1,H4,"{""N"": 55, ""exit"": ""ch20""}",none,1762
+S1_H4_N55-exitch20_news,1,S1,H4,"{""N"": 55, ""exit"": ""ch20""}",news,1759
+S1_H4_N55-exitch20_session,1,S1,H4,"{""N"": 55, ""exit"": ""ch20""}",session,709
+S1_H4_N55-exitch20_d1trend,1,S1,H4,"{""N"": 55, ""exit"": ""ch20""}",d1trend,1191
+S1_H4_N55-exitch20_atrpct,1,S1,H4,"{""N"": 55, ""exit"": ""ch20""}",atrpct,1275
+S1_H4_N55-exitatr3_none,1,S1,H4,"{""N"": 55, ""exit"": ""atr3""}",none,1762
+S1_H4_N55-exitatr3_news,1,S1,H4,"{""N"": 55, ""exit"": ""atr3""}",news,1759
+S1_H4_N55-exitatr3_session,1,S1,H4,"{""N"": 55, ""exit"": ""atr3""}",session,709
+S1_H4_N55-exitatr3_d1trend,1,S1,H4,"{""N"": 55, ""exit"": ""atr3""}",d1trend,1191
+S1_H4_N55-exitatr3_atrpct,1,S1,H4,"{""N"": 55, ""exit"": ""atr3""}",atrpct,1275
+S2_H4_trendRF-refEMA20_none,1,S2,H4,"{""trend"": ""RF"", ""ref"": ""EMA20""}",none,3099
+S2_H4_trendRF-refEMA20_news,1,S2,H4,"{""trend"": ""RF"", ""ref"": ""EMA20""}",news,3083
+S2_H4_trendRF-refEMA20_session,1,S2,H4,"{""trend"": ""RF"", ""ref"": ""EMA20""}",session,1316
+S2_H4_trendRF-refEMA20_d1trend,1,S2,H4,"{""trend"": ""RF"", ""ref"": ""EMA20""}",d1trend,1511
+S2_H4_trendRF-refEMA20_atrpct,1,S2,H4,"{""trend"": ""RF"", ""ref"": ""EMA20""}",atrpct,2116
+S2_H4_trendRF-refKIJUN_none,1,S2,H4,"{""trend"": ""RF"", ""ref"": ""KIJUN""}",none,1972
+S2_H4_trendRF-refKIJUN_news,1,S2,H4,"{""trend"": ""RF"", ""ref"": ""KIJUN""}",news,1961
+S2_H4_trendRF-refKIJUN_session,1,S2,H4,"{""trend"": ""RF"", ""ref"": ""KIJUN""}",session,803
+S2_H4_trendRF-refKIJUN_d1trend,1,S2,H4,"{""trend"": ""RF"", ""ref"": ""KIJUN""}",d1trend,944
+S2_H4_trendRF-refKIJUN_atrpct,1,S2,H4,"{""trend"": ""RF"", ""ref"": ""KIJUN""}",atrpct,1414
+S2_H4_trendST-refEMA20_none,1,S2,H4,"{""trend"": ""ST"", ""ref"": ""EMA20""}",none,3956
+S2_H4_trendST-refEMA20_news,1,S2,H4,"{""trend"": ""ST"", ""ref"": ""EMA20""}",news,3943
+S2_H4_trendST-refEMA20_session,1,S2,H4,"{""trend"": ""ST"", ""ref"": ""EMA20""}",session,1661
+S2_H4_trendST-refEMA20_d1trend,1,S2,H4,"{""trend"": ""ST"", ""ref"": ""EMA20""}",d1trend,2047
+S2_H4_trendST-refEMA20_atrpct,1,S2,H4,"{""trend"": ""ST"", ""ref"": ""EMA20""}",atrpct,2687
+S2_H4_trendST-refKIJUN_none,1,S2,H4,"{""trend"": ""ST"", ""ref"": ""KIJUN""}",none,2644
+S2_H4_trendST-refKIJUN_news,1,S2,H4,"{""trend"": ""ST"", ""ref"": ""KIJUN""}",news,2635
+S2_H4_trendST-refKIJUN_session,1,S2,H4,"{""trend"": ""ST"", ""ref"": ""KIJUN""}",session,1051
+S2_H4_trendST-refKIJUN_d1trend,1,S2,H4,"{""trend"": ""ST"", ""ref"": ""KIJUN""}",d1trend,1357
+S2_H4_trendST-refKIJUN_atrpct,1,S2,H4,"{""trend"": ""ST"", ""ref"": ""KIJUN""}",atrpct,1845
+S3_H4_none,1,S3,H4,{},none,402
+S3_H4_news,1,S3,H4,{},news,401
+S3_H4_session,1,S3,H4,{},session,130
+S3_H4_d1trend,1,S3,H4,{},d1trend,242
+S3_H4_atrpct,1,S3,H4,{},atrpct,281
+S4a_H4_none,1,S4a,H4,{},none,347
+S4a_H4_news,1,S4a,H4,{},news,346
+S4a_H4_session,1,S4a,H4,{},session,115
+S4a_H4_d1trend,1,S4a,H4,{},d1trend,215
+S4a_H4_atrpct,1,S4a,H4,{},atrpct,248
+S4b_H4_none,1,S4b,H4,{},none,1081
+S4b_H4_news,1,S4b,H4,{},news,1077
+S4b_H4_session,1,S4b,H4,{},session,478
+S4b_H4_d1trend,1,S4b,H4,{},d1trend,676
+S4b_H4_atrpct,1,S4b,H4,{},atrpct,683
+S5_M5_sessionLDN-range_min30-target_R1.0_none,1,S5,M5,"{""session"": ""LDN"", ""range_min"": 30, ""target_R"": 1.0}",none,4157
+S5_M5_sessionLDN-range_min30-target_R1.0_news,1,S5,M5,"{""session"": ""LDN"", ""range_min"": 30, ""target_R"": 1.0}",news,4157
+S5_M5_sessionLDN-range_min30-target_R1.0_d1trend,1,S5,M5,"{""session"": ""LDN"", ""range_min"": 30, ""target_R"": 1.0}",d1trend,2097
+S5_M5_sessionLDN-range_min30-target_R1.0_atrpct,1,S5,M5,"{""session"": ""LDN"", ""range_min"": 30, ""target_R"": 1.0}",atrpct,3822
+S5_M5_sessionLDN-range_min30-target_R2.0_none,1,S5,M5,"{""session"": ""LDN"", ""range_min"": 30, ""target_R"": 2.0}",none,4157
+S5_M5_sessionLDN-range_min30-target_R2.0_news,1,S5,M5,"{""session"": ""LDN"", ""range_min"": 30, ""target_R"": 2.0}",news,4157
+S5_M5_sessionLDN-range_min30-target_R2.0_d1trend,1,S5,M5,"{""session"": ""LDN"", ""range_min"": 30, ""target_R"": 2.0}",d1trend,2097
+S5_M5_sessionLDN-range_min30-target_R2.0_atrpct,1,S5,M5,"{""session"": ""LDN"", ""range_min"": 30, ""target_R"": 2.0}",atrpct,3822
+S5_M5_sessionLDN-range_min60-target_R1.0_none,1,S5,M5,"{""session"": ""LDN"", ""range_min"": 60, ""target_R"": 1.0}",none,3835
+S5_M5_sessionLDN-range_min60-target_R1.0_news,1,S5,M5,"{""session"": ""LDN"", ""range_min"": 60, ""target_R"": 1.0}",news,3834
+S5_M5_sessionLDN-range_min60-target_R1.0_d1trend,1,S5,M5,"{""session"": ""LDN"", ""range_min"": 60, ""target_R"": 1.0}",d1trend,1970
+S5_M5_sessionLDN-range_min60-target_R1.0_atrpct,1,S5,M5,"{""session"": ""LDN"", ""range_min"": 60, ""target_R"": 1.0}",atrpct,3534
+S5_M5_sessionLDN-range_min60-target_R2.0_none,1,S5,M5,"{""session"": ""LDN"", ""range_min"": 60, ""target_R"": 2.0}",none,3835
+S5_M5_sessionLDN-range_min60-target_R2.0_news,1,S5,M5,"{""session"": ""LDN"", ""range_min"": 60, ""target_R"": 2.0}",news,3834
+S5_M5_sessionLDN-range_min60-target_R2.0_d1trend,1,S5,M5,"{""session"": ""LDN"", ""range_min"": 60, ""target_R"": 2.0}",d1trend,1970
+S5_M5_sessionLDN-range_min60-target_R2.0_atrpct,1,S5,M5,"{""session"": ""LDN"", ""range_min"": 60, ""target_R"": 2.0}",atrpct,3534
+S5_M5_sessionNY-range_min30-target_R1.0_none,1,S5,M5,"{""session"": ""NY"", ""range_min"": 30, ""target_R"": 1.0}",none,4066
+S5_M5_sessionNY-range_min30-target_R1.0_news,1,S5,M5,"{""session"": ""NY"", ""range_min"": 30, ""target_R"": 1.0}",news,4058
+S5_M5_sessionNY-range_min30-target_R1.0_d1trend,1,S5,M5,"{""session"": ""NY"", ""range_min"": 30, ""target_R"": 1.0}",d1trend,1957
+S5_M5_sessionNY-range_min30-target_R1.0_atrpct,1,S5,M5,"{""session"": ""NY"", ""range_min"": 30, ""target_R"": 1.0}",atrpct,4044
+S5_M5_sessionNY-range_min30-target_R2.0_none,1,S5,M5,"{""session"": ""NY"", ""range_min"": 30, ""target_R"": 2.0}",none,4066
+S5_M5_sessionNY-range_min30-target_R2.0_news,1,S5,M5,"{""session"": ""NY"", ""range_min"": 30, ""target_R"": 2.0}",news,4058
+S5_M5_sessionNY-range_min30-target_R2.0_d1trend,1,S5,M5,"{""session"": ""NY"", ""range_min"": 30, ""target_R"": 2.0}",d1trend,1957
+S5_M5_sessionNY-range_min30-target_R2.0_atrpct,1,S5,M5,"{""session"": ""NY"", ""range_min"": 30, ""target_R"": 2.0}",atrpct,4044
+S5_M5_sessionNY-range_min60-target_R1.0_none,1,S5,M5,"{""session"": ""NY"", ""range_min"": 60, ""target_R"": 1.0}",none,3526
+S5_M5_sessionNY-range_min60-target_R1.0_news,1,S5,M5,"{""session"": ""NY"", ""range_min"": 60, ""target_R"": 1.0}",news,3518
+S5_M5_sessionNY-range_min60-target_R1.0_d1trend,1,S5,M5,"{""session"": ""NY"", ""range_min"": 60, ""target_R"": 1.0}",d1trend,1769
+S5_M5_sessionNY-range_min60-target_R1.0_atrpct,1,S5,M5,"{""session"": ""NY"", ""range_min"": 60, ""target_R"": 1.0}",atrpct,3496
+S5_M5_sessionNY-range_min60-target_R2.0_none,1,S5,M5,"{""session"": ""NY"", ""range_min"": 60, ""target_R"": 2.0}",none,3526
+S5_M5_sessionNY-range_min60-target_R2.0_news,1,S5,M5,"{""session"": ""NY"", ""range_min"": 60, ""target_R"": 2.0}",news,3518
+S5_M5_sessionNY-range_min60-target_R2.0_d1trend,1,S5,M5,"{""session"": ""NY"", ""range_min"": 60, ""target_R"": 2.0}",d1trend,1769
+S5_M5_sessionNY-range_min60-target_R2.0_atrpct,1,S5,M5,"{""session"": ""NY"", ""range_min"": 60, ""target_R"": 2.0}",atrpct,3496
+S5_M15_sessionLDN-range_min30-target_R1.0_none,1,S5,M15,"{""session"": ""LDN"", ""range_min"": 30, ""target_R"": 1.0}",none,4068
+S5_M15_sessionLDN-range_min30-target_R1.0_news,1,S5,M15,"{""session"": ""LDN"", ""range_min"": 30, ""target_R"": 1.0}",news,4068
+S5_M15_sessionLDN-range_min30-target_R1.0_d1trend,1,S5,M15,"{""session"": ""LDN"", ""range_min"": 30, ""target_R"": 1.0}",d1trend,2055
+S5_M15_sessionLDN-range_min30-target_R1.0_atrpct,1,S5,M15,"{""session"": ""LDN"", ""range_min"": 30, ""target_R"": 1.0}",atrpct,2910
+S5_M15_sessionLDN-range_min30-target_R2.0_none,1,S5,M15,"{""session"": ""LDN"", ""range_min"": 30, ""target_R"": 2.0}",none,4068
+S5_M15_sessionLDN-range_min30-target_R2.0_news,1,S5,M15,"{""session"": ""LDN"", ""range_min"": 30, ""target_R"": 2.0}",news,4068
+S5_M15_sessionLDN-range_min30-target_R2.0_d1trend,1,S5,M15,"{""session"": ""LDN"", ""range_min"": 30, ""target_R"": 2.0}",d1trend,2055
+S5_M15_sessionLDN-range_min30-target_R2.0_atrpct,1,S5,M15,"{""session"": ""LDN"", ""range_min"": 30, ""target_R"": 2.0}",atrpct,2910
+S5_M15_sessionLDN-range_min60-target_R1.0_none,1,S5,M15,"{""session"": ""LDN"", ""range_min"": 60, ""target_R"": 1.0}",none,3693
+S5_M15_sessionLDN-range_min60-target_R1.0_news,1,S5,M15,"{""session"": ""LDN"", ""range_min"": 60, ""target_R"": 1.0}",news,3692
+S5_M15_sessionLDN-range_min60-target_R1.0_d1trend,1,S5,M15,"{""session"": ""LDN"", ""range_min"": 60, ""target_R"": 1.0}",d1trend,1889
+S5_M15_sessionLDN-range_min60-target_R1.0_atrpct,1,S5,M15,"{""session"": ""LDN"", ""range_min"": 60, ""target_R"": 1.0}",atrpct,2776
+S5_M15_sessionLDN-range_min60-target_R2.0_none,1,S5,M15,"{""session"": ""LDN"", ""range_min"": 60, ""target_R"": 2.0}",none,3693
+S5_M15_sessionLDN-range_min60-target_R2.0_news,1,S5,M15,"{""session"": ""LDN"", ""range_min"": 60, ""target_R"": 2.0}",news,3692
+S5_M15_sessionLDN-range_min60-target_R2.0_d1trend,1,S5,M15,"{""session"": ""LDN"", ""range_min"": 60, ""target_R"": 2.0}",d1trend,1889
+S5_M15_sessionLDN-range_min60-target_R2.0_atrpct,1,S5,M15,"{""session"": ""LDN"", ""range_min"": 60, ""target_R"": 2.0}",atrpct,2776
+S5_M15_sessionNY-range_min30-target_R1.0_none,1,S5,M15,"{""session"": ""NY"", ""range_min"": 30, ""target_R"": 1.0}",none,3932
+S5_M15_sessionNY-range_min30-target_R1.0_news,1,S5,M15,"{""session"": ""NY"", ""range_min"": 30, ""target_R"": 1.0}",news,3924
+S5_M15_sessionNY-range_min30-target_R1.0_d1trend,1,S5,M15,"{""session"": ""NY"", ""range_min"": 30, ""target_R"": 1.0}",d1trend,1914
+S5_M15_sessionNY-range_min30-target_R1.0_atrpct,1,S5,M15,"{""session"": ""NY"", ""range_min"": 30, ""target_R"": 1.0}",atrpct,3860
+S5_M15_sessionNY-range_min30-target_R2.0_none,1,S5,M15,"{""session"": ""NY"", ""range_min"": 30, ""target_R"": 2.0}",none,3932
+S5_M15_sessionNY-range_min30-target_R2.0_news,1,S5,M15,"{""session"": ""NY"", ""range_min"": 30, ""target_R"": 2.0}",news,3924
+S5_M15_sessionNY-range_min30-target_R2.0_d1trend,1,S5,M15,"{""session"": ""NY"", ""range_min"": 30, ""target_R"": 2.0}",d1trend,1914
+S5_M15_sessionNY-range_min30-target_R2.0_atrpct,1,S5,M15,"{""session"": ""NY"", ""range_min"": 30, ""target_R"": 2.0}",atrpct,3860
+S5_M15_sessionNY-range_min60-target_R1.0_none,1,S5,M15,"{""session"": ""NY"", ""range_min"": 60, ""target_R"": 1.0}",none,3296
+S5_M15_sessionNY-range_min60-target_R1.0_news,1,S5,M15,"{""session"": ""NY"", ""range_min"": 60, ""target_R"": 1.0}",news,3288
+S5_M15_sessionNY-range_min60-target_R1.0_d1trend,1,S5,M15,"{""session"": ""NY"", ""range_min"": 60, ""target_R"": 1.0}",d1trend,1670
+S5_M15_sessionNY-range_min60-target_R1.0_atrpct,1,S5,M15,"{""session"": ""NY"", ""range_min"": 60, ""target_R"": 1.0}",atrpct,3237
+S5_M15_sessionNY-range_min60-target_R2.0_none,1,S5,M15,"{""session"": ""NY"", ""range_min"": 60, ""target_R"": 2.0}",none,3296
+S5_M15_sessionNY-range_min60-target_R2.0_news,1,S5,M15,"{""session"": ""NY"", ""range_min"": 60, ""target_R"": 2.0}",news,3288
+S5_M15_sessionNY-range_min60-target_R2.0_d1trend,1,S5,M15,"{""session"": ""NY"", ""range_min"": 60, ""target_R"": 2.0}",d1trend,1670
+S5_M15_sessionNY-range_min60-target_R2.0_atrpct,1,S5,M15,"{""session"": ""NY"", ""range_min"": 60, ""target_R"": 2.0}",atrpct,3237
+S1_M15_N20-exitch10_session+atrpct,2,S1,M15,"{""N"": 20, ""exit"": ""ch10""}",session+atrpct,17675
+S1_M15_N20-exitch20_session+atrpct,2,S1,M15,"{""N"": 20, ""exit"": ""ch20""}",session+atrpct,17675
+S1_M15_N20-exitatr3_session+atrpct,2,S1,M15,"{""N"": 20, ""exit"": ""atr3""}",session+atrpct,17675
+S2_M15_trendRF-refEMA20_session+atrpct,2,S2,M15,"{""trend"": ""RF"", ""ref"": ""EMA20""}",session+atrpct,21269
+S2_M15_trendRF-refKIJUN_session+atrpct,2,S2,M15,"{""trend"": ""RF"", ""ref"": ""KIJUN""}",session+atrpct,17437
+S3_M15_news+session+atrpct,2,S3,M15,{},news+session+atrpct,3337
+S4a_M15_news+session+atrpct,2,S4a,M15,{},news+session+atrpct,3001
+S4b_M15_session+atrpct,2,S4b,M15,{},session+atrpct,6061
+S1_H1_N20-exitch10_news+session,2,S1,H1,"{""N"": 20, ""exit"": ""ch10""}",news+session,5854
+S1_H1_N20-exitch20_news+session,2,S1,H1,"{""N"": 20, ""exit"": ""ch20""}",news+session,5854
+S1_H1_N55-exitch10_news+atrpct,2,S1,H1,"{""N"": 55, ""exit"": ""ch10""}",news+atrpct,4479
+S1_H1_N55-exitch20_news+atrpct,2,S1,H1,"{""N"": 55, ""exit"": ""ch20""}",news+atrpct,4479
+S1_H1_N55-exitatr3_news+atrpct,2,S1,H1,"{""N"": 55, ""exit"": ""atr3""}",news+atrpct,4479
+S2_H1_trendRF-refEMA20_news+atrpct,2,S2,H1,"{""trend"": ""RF"", ""ref"": ""EMA20""}",news+atrpct,8484
+S2_H1_trendST-refKIJUN_news+session,2,S2,H1,"{""trend"": ""ST"", ""ref"": ""KIJUN""}",news+session,6223
+S4a_H1_session+atrpct,2,S4a,H1,{},session+atrpct,351
+S4b_H1_news+atrpct,2,S4b,H1,{},news+atrpct,2763
+S1_H4_N20-exitch20_d1trend+atrpct,2,S1,H4,"{""N"": 20, ""exit"": ""ch20""}",d1trend+atrpct,1204
+S1_H4_N20-exitatr3_d1trend+atrpct,2,S1,H4,"{""N"": 20, ""exit"": ""atr3""}",d1trend+atrpct,1204
+S1_H4_N55-exitch10_d1trend+atrpct,2,S1,H4,"{""N"": 55, ""exit"": ""ch10""}",d1trend+atrpct,864
+S1_H4_N55-exitch20_d1trend+atrpct,2,S1,H4,"{""N"": 55, ""exit"": ""ch20""}",d1trend+atrpct,864
+S1_H4_N55-exitatr3_d1trend+atrpct,2,S1,H4,"{""N"": 55, ""exit"": ""atr3""}",d1trend+atrpct,864
+S2_H4_trendST-refEMA20_news+session+atrpct,2,S2,H4,"{""trend"": ""ST"", ""ref"": ""EMA20""}",news+session+atrpct,1108
+S2_H4_trendST-refKIJUN_session+d1trend+atrpct,2,S2,H4,"{""trend"": ""ST"", ""ref"": ""KIJUN""}",session+d1trend+atrpct,349
+S5_M5_sessionNY-range_min60-target_R2.0_news+d1trend,2,S5,M5,"{""session"": ""NY"", ""range_min"": 60, ""target_R"": 2.0}",news+d1trend,1764
+S5_M15_sessionLDN-range_min30-target_R1.0_d1trend+atrpct,2,S5,M15,"{""session"": ""LDN"", ""range_min"": 30, ""target_R"": 1.0}",d1trend+atrpct,1475
+S5_M15_sessionLDN-range_min30-target_R2.0_d1trend+atrpct,2,S5,M15,"{""session"": ""LDN"", ""range_min"": 30, ""target_R"": 2.0}",d1trend+atrpct,1475
+S5_M15_sessionLDN-range_min60-target_R1.0_d1trend+atrpct,2,S5,M15,"{""session"": ""LDN"", ""range_min"": 60, ""target_R"": 1.0}",d1trend+atrpct,1406
+S5_M15_sessionNY-range_min60-target_R1.0_d1trend+atrpct,2,S5,M15,"{""session"": ""NY"", ""range_min"": 60, ""target_R"": 1.0}",d1trend+atrpct,1636
+S5_M15_sessionNY-range_min60-target_R2.0_news+d1trend,2,S5,M15,"{""session"": ""NY"", ""range_min"": 60, ""target_R"": 2.0}",news+d1trend,1665
