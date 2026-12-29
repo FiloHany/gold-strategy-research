@@ -43,8 +43,7 @@ the unopened holdout for a better idea.
 
 ## 2. What was built
 
-All code is in `source/goldcore/`, in a local git repo on branch `main` that was never
-pushed. 64 automated tests pass.
+All code is in this repo. 64 automated tests pass.
 
 | Phase | What | Files |
 |---|---|---|
@@ -306,7 +305,7 @@ balance, the average trade uses only about 72% of the target risk. Full tables:
 
 ## 8. Reproducing it
 
-From `source/goldcore/` with the project venv:
+From this folder with the project venv:
 
 ```
 ../.venv/Scripts/python.exe -B run_phase2.py      # about 7 minutes; trades go to results/trades/ (not in git)

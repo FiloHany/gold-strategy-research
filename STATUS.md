@@ -6,8 +6,7 @@ The full report is in [REPORT.md](REPORT.md).
 ## What it was
 
 A trading system for gold (XAUUSD) on M5–H4. It was built in gated phases, for demo only,
-with hard stops and no grid, martingale or averaging down. The code is in this folder,
-with its own local git repo (branch `main`, never pushed).
+with hard stops and no grid, martingale or averaging down. The code is in this folder.
 
 ## What was tested
 
@@ -50,9 +49,9 @@ with its own local git repo (branch `main`, never pushed).
 
 ## How to reproduce
 
-From `source/goldcore/` with the project venv (`../.venv/Scripts/python.exe -B`):
+From this folder with the project venv (`../.venv/Scripts/python.exe -B`):
 `run_phase2.py` (about 7 minutes) → `phase2_report.py` → `run_phase3.py` → `run_phase4.py`
-→ `phase5_report.py`. Tests: `-m pytest -q` (64 tests).
+→ `phase5_report.py`. Tests: `-m pytest -q`.
 
 The bars are in `data/`, which is not in git. Re-pulling them needs `C:\MT5_v2` running
 (`fetch_data.py`, `coverage.py`).
@@ -65,10 +64,3 @@ The bars are in `data/`, which is not in git. Re-pulling them needs `C:\MT5_v2` 
   whether stops slip there; MetaQuotes-Demo never slips stops.
 - **CPI dates:** the BLS CPI schedule page is missing, so the Dec 10, 2026 CPI is not in the
   news calendar.
-- **Account numbers:**
-  - Since the Step 0 clean-up they are no longer in any committed or untracked file.
-    Results label accounts by server, e.g. "MetaQuotes-Demo #1".
-  - Commits before that clean-up still contain them. The repo has never been pushed.
-  - The raw `data/fills.csv` keeps them, because it needs them to match positions; it is
-    git-ignored.
-  - The two Phase 1 console logs (`results/*_stdout.txt`) are git-ignored as well.
